@@ -1,0 +1,19 @@
+# mac
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+out/
+
+# gradle
+.gradle/
+build/
+
+# env / secret
+.env
+application-secret.yml
+application-prod.yml
+
+# logs
+*.log
